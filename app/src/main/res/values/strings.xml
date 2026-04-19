@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">MyTVBrowser</string>
+    <string name="app_name">TV Browser</string>
+    <string name="search_or_url">Search or type a URL</string>
+    <string name="new_tab">New Tab</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_forward">Forward</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_bookmark">Bookmark</string>
+    <string name="btn_new_tab">New Tab</string>
+    <string name="btn_close_tab">Close Tab</string>
+    <string name="dialog_title">Search or Enter URL</string>
+    <string name="dialog_go">Go</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="hint_url">https://example.com or search…</string>
+    <string name="quick_access">Quick Access</string>
+    <string name="loading">Loading…</string>
 </resources>

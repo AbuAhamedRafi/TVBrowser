@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single tab item in the tab bar -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="180dp"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/tab_item_background"
+    android:paddingStart="12dp"
+    android:paddingEnd="4dp"
+    android:focusable="true"
+    android:focusableInTouchMode="true"
+    android:clickable="true">
+
+    <!-- Favicon (16x16) -->
+    <ImageView
+        android:id="@+id/tabFavicon"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="8dp"
+        android:scaleType="fitCenter"
+        android:visibility="gone" />
+
+    <!-- Tab title -->
+    <TextView
+        android:id="@+id/tabTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="New Tab"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:ellipsize="end"
+        android:singleLine="true" />
+
+    <!-- Close tab button -->
+    <ImageButton
+        android:id="@+id/btnCloseTab"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_close"
+        android:background="@drawable/ripple_circle"
+        android:padding="5dp"
+        android:focusable="true"
+        android:contentDescription="@string/btn_close_tab"
+        android:scaleType="fitCenter" />
+
+</LinearLayout>

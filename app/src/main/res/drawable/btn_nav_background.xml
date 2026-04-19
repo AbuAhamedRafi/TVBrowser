@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Background for nav buttons (Back, Forward, Refresh, Home, Bookmark, New Tab) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Focused via D-pad: bright blue outline -->
+    <item android:state_focused="true">
+        <shape android:shape="oval">
+            <solid android:color="#1E2A4A" />
+            <stroke android:width="2dp" android:color="@color/focus_border" />
+        </shape>
+    </item>
+
+    <!-- Pressed -->
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#2A3A5A" />
+        </shape>
+    </item>
+
+    <!-- Default: transparent -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+</selector>

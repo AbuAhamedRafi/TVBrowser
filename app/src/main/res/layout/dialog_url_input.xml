@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- URL/Search input dialog layout -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <EditText
+        android:id="@+id/etUrlInput"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@drawable/url_bar_background"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_hint"
+        android:inputType="textUri"
+        android:imeOptions="actionGo"
+        android:selectAllOnFocus="true"
+        android:textSize="16sp"
+        android:hint="@string/hint_url"
+        android:singleLine="true" />
+
+</LinearLayout>
